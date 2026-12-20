@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Arbiter Hacks V1",
+    "url": "https://arbiter-hacks-v1.devpost.com/",
+    "closes_at": "2026-12-21T10:15:00+05:30",
+    "prize": "$7,800",
+    "note": "question-vault entered"
+  },
+  {
+    "title": "OpenClaw Challenge: Round 2",
+    "url": "https://dev.to/challenges/openclaw-2026-12-16",
+    "closes_at": "2026-12-24T13:29:00+05:30",
+    "prize": "$5,000 credits",
+    "note": "DEV post plus demo video"
+  },
+  {
+    "title": "Sentry Agent Tracing Challenge",
+    "url": "https://dev.to/challenges/sentry-2026-12-02",
+    "closes_at": "2026-12-28T13:29:00+05:30",
+    "prize": "$1,000 x3",
+    "note": "traces and screenshots in the post"
+  },
+  {
+    "title": "HackTheFashion Global'26",
+    "url": "https://hackthefashion-global-26.devpost.com/",
+    "closes_at": "2027-01-01T03:30:00+05:30",
+    "prize": "$5,000",
+    "note": "Clothsy try-on API"
+  },
+  {
+    "title": "AI in Finance: Investing & Financial Decisions",
+    "url": "https://ai-in-finance-investing.devpost.com/",
+    "closes_at": "2027-01-11T10:15:00+05:30",
+    "prize": "certificates",
+    "note": "students, 14+"
+  },
+  {
+    "title": "Nebius AI Builder Hackathon",
+    "url": "https://nebiusaibuilderhackathon.devpost.com/",
+    "closes_at": "2027-03-12T00:00:00+05:30",
+    "prize": "$50,000",
+    "note": "needs a Nebius key"
+  }
+]
