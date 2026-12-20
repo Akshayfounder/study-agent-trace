@@ -1,0 +1,9 @@
+{
+  "name": "study-agent-trace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "A small study-planning agent instrumented with Sentry Agent Tracing",
+  "scripts": { "start": "node agent.js" },
+  "dependencies": { "@sentry/node": "^10.0.0" }
+}
